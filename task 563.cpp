@@ -14,7 +14,6 @@ int main() {
 
     if (firstDayOfMonth < 1 || firstDayOfMonth > 7 || day < 1 || day > 31) {
         std::cout << "Ошибка: неверные числа.\n";
-        return 1;
     }
 
     int weekend = (day - 1 + firstDayOfMonth - 1) % 7 + 1;
