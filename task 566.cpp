@@ -9,9 +9,11 @@ int main() {
     std::cout << "Введите текущий день, месяц, год и дату рождения клиента день, месяц, год:\n";
     std::cin >> today >> currentMonth >> currentYear >> birthday >> monthOfBirth >> yearOfBirth;
 
-    yearOfBirth += 18;
+    int year18 = yearOfBirth + 18;
 
-    if (birthday < today || (yearOfBirth == currentYear && (monthOfBirth < currentMonth || (monthOfBirth == currentMonth && birthday < today))))
+    if (year18 < currentYear ||
+        (year18 == currentYear && monthOfBirth < currentMonth) ||
+        (year18 == currentYear && monthOfBirth == currentMonth && birthday < today))
         std::cout << "Можно продать алкоголь!\n";
     else
         std::cout << "Нельзя продавать алкоголь!\n";
